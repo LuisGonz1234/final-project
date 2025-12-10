@@ -1,0 +1,13 @@
+WireframeHomepageM
++-------------------------+
+| [HEADER] [☰]		  |
++-------------------------+
+| [HERO IMAGE/BANNER]     |
+| Headline + short blurb  |
++-------------------------+
+| [MAIN] 		  |
+| - About intro 	  |
+| - Link to projects	  |
++-------------------------+
+| [FOOTER]		  |
++-------------------------+

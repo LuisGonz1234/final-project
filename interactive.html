@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>JavaScript Interaction</h1>
+    <button id="menu-btn">☰</button>
+
+    <nav id="mobile-nav" class="hidden">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="grid.html">CSS Grid</a>
+        <a href="bootstrap.html">Bootstrap</a>
+        <a href="interactive.html">Interactive Page</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Color Change Demo</h2>
+    <p>Click a button to change the color of the box.</p>
+
+    <div id="color-box"></div>
+
+    <div class="btn-row">
+        <button onclick="changeColor('red')">Red</button>
+        <button onclick="changeColor('blue')">Blue</button>
+        <button onclick="changeColor('green')">Green</button>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2024 Luis Gonzalez</p>
+</footer>
+
+</body>
+</html>

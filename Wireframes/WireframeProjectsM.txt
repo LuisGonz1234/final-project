@@ -1,0 +1,12 @@
+WireframeProjectsM
++--------------------------+
+| [HEADER] [hamburger icon]|
++--------------------------+
+| Project Title		   |
+| [IMAGE] 		   |
+| Short description	   |
+| What I learned (text)    |
+| Repeat for each project  |
++--------------------------+
+| [FOOTER] 		   |
++--------------------------+

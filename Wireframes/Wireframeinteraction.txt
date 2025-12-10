@@ -1,0 +1,11 @@
+Wireframeinteraction
++-------------------------+
+| [HEADER] [☰] |
++-------------------------+
+| Section: Demonstration |
+| - A box or element the JS will change (color, size, content) |
+| - Controls: buttons / inputs to trigger JS changes |
+| - Explanation text |
++-------------------------+
+| FOOTER |
++-------------------------+
